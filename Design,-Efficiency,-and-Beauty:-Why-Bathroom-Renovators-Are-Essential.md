@@ -3,6 +3,8 @@ Your bathroom is an essential part of your home, and it deserves to be a space t
 ## Design Expertise:
 Bathroom renovators Sydney are design experts who understand how to create visually appealing and functional spaces. They stay up-to-date with the latest design trends and can offer innovative ideas to enhance the aesthetics of your bathroom. From selecting the perfect colour palette to recommending fixtures and finishes that complement your style, their design expertise ensures a cohesive and visually pleasing result.
 
+![renovators sydney](https://github.com/preciousbathroom/Bathroom-Renovators/assets/111960763/7610075c-86e6-450b-80f9-0da28299b13a)
+
 ## Space Optimisation:
 Bathrooms often have limited space, and maximising every square inch is crucial. Bathroom renovators have the knowledge and experience to optimise your bathroom layout, making the most available space. They can suggest clever storage solutions, utilise corners efficiently, and create a seamless flow that enhances functionality and aesthetics. You can achieve a spacious and organised bathroom with their expertise, even in a small area.
 
